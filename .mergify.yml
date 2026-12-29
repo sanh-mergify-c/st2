@@ -1,0 +1,5 @@
+queue_rules:
+  - name: default
+    merge_method: merge
+    queue_conditions:
+      - check-success = ci
